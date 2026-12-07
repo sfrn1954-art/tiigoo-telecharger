@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIIGOO POS — دليل التثبيت والتشغيل</title>
+<style>
+  :root { --gold:#B8860B; --gold2:#FFD94A; --ink:#111827; --muted:#4b5563; --line:#e7e2d4; --bg:#faf8f2; }
+  body { margin:0; font-family: Tahoma, "Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.9; }
+  header { background:#0b0c0f; color:#fff; padding:22px 28px; border-bottom:4px solid var(--gold2); }
+  header b { color:var(--gold2); font-size:1.5rem; letter-spacing:.5px; } header p { margin:4px 0 0; opacity:.85; }
+  main { max-width:900px; margin:0 auto; padding:20px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px 22px; margin-bottom:16px; }
+  h2 { margin:0 0 8px; font-size:1.15rem; color:#7a5a00; }
+  ol, ul { padding-inline-start:22px; margin:6px 0; }
+  .note { background:#fff8db; border:1px solid #f0dc8a; border-radius:12px; padding:8px 14px; font-size:.93rem; }
+  code { direction:ltr; unicode-bidi:embed; background:#f3f1ea; padding:1px 6px; border-radius:6px; }
+  table { width:100%; border-collapse:collapse; font-size:.93rem; } td, th { border-top:1px solid var(--line); padding:6px 4px; text-align:start; vertical-align:top; }
+  @media print { body { background:#fff; } section { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header><b>TIIGOO POS</b><p>دليل التثبيت والتشغيل — Windows 10 / 11 (64 بت)</p></header>
+<main>
+<section>
+  <h2>محتوى هذا المجلد</h2>
+  <table>
+    <tr><td><code>TIIGOO-POS-Setup-x.y.z.exe</code></td><td>مثبّت البرنامج على Windows.</td></tr>
+    <tr><td><code>….exe.sha256</code> و <code>build-manifest.json</code></td><td>بصمة الملف ومعلومات النسخة (للتأكد أن الملف سليم).</td></tr>
+    <tr><td><code>TIIGOO-Display-….apk</code></td><td>تطبيق شاشة الزبون للتلفاز الذكي (Android TV) — اختياري.</td></tr>
+  </table>
+</section>
+<section>
+  <h2>1) التثبيت على الحاسوب</h2>
+  <ol>
+    <li>انقر مرتين على <code>TIIGOO-POS-Setup-x.y.z.exe</code>.</li>
+    <li>قد يظهر تنبيه Windows «حمى Windows جهاز الكمبيوتر»: اضغط <b>مزيد من المعلومات</b> ثم <b>التشغيل على أي حال</b> (النسخة غير موقّعة رقمياً حالياً).</li>
+    <li>اتبع خطوات المثبّت. لا يحتاج صلاحيات المسؤول، ولا الإنترنت، ولا أي برنامج آخر.</li>
+    <li>عند الانتهاء يظهر اختصار <b>TIIGOO POS</b> على سطح المكتب وفي قائمة ابدأ.</li>
+  </ol>
+</section>
+<section>
+  <h2>2) أول تشغيل</h2>
+  <ol>
+    <li>يبدأ البرنامج بفترة تجربة مجانية، أو أدخل <b>مفتاح الترخيص</b> من الإعدادات ← الترخيص (يحتاج الإنترنت مرة واحدة للتفعيل، ثم يعمل البرنامج بدون إنترنت).</li>
+    <li>أنشئ رمز PIN للمدير، ثم أضف الكاشير من شاشة المستخدمين.</li>
+    <li>املأ بيانات المحل (الاسم، الشعار، العملة) من الإعدادات ← المحل.</li>
+  </ol>
+  <p class="note">البيع لا يتوقف أبداً عند انقطاع الإنترنت: كل البيانات محفوظة على هذا الحاسوب.</p>
+</section>
+<section>
+  <h2>3) الطابعة ودرج النقود</h2>
+  <ul>
+    <li>الإعدادات ← تجربة الاستعمال ← <b>طابعة الوصل</b>: اختر نوع الاتصال (طابعة Windows، شبكة/واي فاي بعنوان IP، منفذ COM، أو بلوتوث على الهاتف) ثم <b>طباعة تجريبية</b>.</li>
+    <li><b>الدرج</b>: «عبر الطابعة» (الأكثر شيوعاً) أو «منفذ COM مستقل». زر <b>فتح الدرج</b> للمدير فقط ويُسجَّل في السجل.</li>
+    <li>يُفتح الدرج تلقائياً بعد البيع النقدي، وبعد بيع آجل دُفع منه مبلغ نقداً (لا يُفتح للتوصيل) — يمكن إيقاف ذلك من نفس الصفحة.</li>
+    <li>لفتح الدرج عبر الطابعة اختر اتصالاً مباشراً بالطابعة (وليس «نافذة طباعة Windows»).</li>
+  </ul>
+</section>
+<section>
+  <h2>4) شاشة الزبون</h2>
+  <ul>
+    <li><b>شاشة ثانية HDMI</b>: الإعدادات ← شاشة الزبون. الفيديو والصور تُرفع كملفات من الحاسوب (الروابط من الإنترنت لا تعمل لأن البرنامج يعمل بدون إنترنت).</li>
+    <li><b>تلفاز ذكي على الواي فاي</b>: ثبّت <code>TIIGOO-Display-….apk</code> على التلفاز (من USB عبر مدير الملفات)، ثم من البرنامج: شاشة الزبون ← التلفزيونات ← إضافة.</li>
+  </ul>
+</section>
+<section>
+  <h2>5) المزامنة بين الأجهزة (اختياري)</h2>
+  <ul>
+    <li>الحاسوب الرئيسي هو المرجع. من شاشة المزامنة: <b>إضافة جهاز</b> ثم امسح الرمز بالهاتف أو الحاسوب الثاني (على نفس الشبكة، أو عبر السحابة إن كانت مفعّلة).</li>
+    <li>إذا عُدّل نفس الحقل على جهازين، تبقى قيمة الحاسوب الرئيسي وتظهر الأخرى في «مركز التعارضات» لتختار.</li>
+  </ul>
+</section>
+<section>
+  <h2>6) النسخ الاحتياطي والتحديث</h2>
+  <ul>
+    <li>نسخة احتياطية تلقائية عند الإغلاق في <code>المستندات\np-pos-backups</code>، ويمكن إنشاء نسخة يدوية من الإعدادات ← النظام.</li>
+    <li><b>التحديث</b>: شغّل مثبّت النسخة الجديدة فوق القديمة. البيانات محفوظة في <code>%APPDATA%\np-pos</code> ولا تُمسح عند التحديث.</li>
+    <li>إزالة البرنامج من «التطبيقات» في Windows لا تحذف بياناتك؛ احتفظ بنسخة احتياطية قبل أي تغيير للحاسوب.</li>
+  </ul>
+</section>
+<section>
+  <h2>7) الدعم</h2>
+  <p>معلومات التواصل موجودة داخل البرنامج في صفحة <b>الدعم والتواصل</b>.</p>
+</section>
+</main>
+</body>
+</html>
